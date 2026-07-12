@@ -89,12 +89,7 @@ container.addEventListener("click", handlerClick);
 function handlerClick(event) {
     event.preventDefault();
 
-    const {currentTarget, target} = event;
-    if(currentTarget === target) {
-        return;
-    }
-
-    const imgElement = target.closest(".gallery-image");
+    const imgElement = event.target.closest(".gallery-image");
     if (!imgElement) {
         return;
     }
